@@ -31,7 +31,7 @@
     "@milkdown/theme-nord": "^7.23.1",
     "@octokit/core": "^7.0.8",
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
-    "browser-fs-access": "^0.39.0",
+    "browser-fs-access": "^0.40.0",
     "dayjs": "^1.11.23",
     "dotenv": "^18.0.10",
     "events": "^3.3.0",
